@@ -16,7 +16,7 @@ function createRow(){
         row.appendChild(box);
         //adding hover effect
         box.addEventListener('mouseover', (e) => {
-            box.style.backgroundColor = 'black';
+            box.style.backgroundColor = 'orange';
         })
     }
     return row;
