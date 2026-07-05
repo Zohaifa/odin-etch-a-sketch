@@ -1,5 +1,6 @@
+const container = document.querySelector("#container");
+
 function createGrid(){
-    const container = document.querySelector("#container");
     for(let i = 0; i<16; i++){
         const row = createRow();
         container.appendChild(row);
@@ -13,9 +14,12 @@ function createRow(){
         const box = document.createElement('div');
         box.classList.add('box');
         row.appendChild(box);
+        //adding hover effect
+        box.addEventListener('mouseover', (e) => {
+            box.style.backgroundColor = 'black';
+        })
     }
     return row;
 }
-
 
 createGrid();
