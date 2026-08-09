@@ -26,7 +26,10 @@ function createRow(n){
         box.style.height = `${100/n}vh`;
         //adding hover effect
         box.addEventListener('mouseover', (e) => {
-            box.style.backgroundColor = 'orange';
+            let x = Math.random()*255;
+            let y = Math.random()*255;
+            let z = Math.random()*255;
+            box.style.backgroundColor = `rgb(${x}, ${y}, ${z})`;
         })
     }
     return row;
